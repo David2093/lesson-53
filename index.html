@@ -1,16 +1,60 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta charset="UTF-8" />
+    <title>SVG Фігури</title>
 </head>
 
 <body>
-    <svg width="600" height="400" style="outline: 2px dashed black;">
-        <rect width="250" height="150" fill="orange" stroke="black" stroke-width="4" x="340" y="5" rx="40" />
-        <circle r="100" fill="green" stroke="yellow" stroke-width="4" cx="105" cy="105"/>
+
+
+
+    <style>
+        .circle {
+            fill: #6ba8ff;
+            stroke: #1f4e91;
+            stroke-width: 2;
+            fill-opacity: 0.4;
+        }
+
+        .rect {
+            fill: #ffc857;
+            stroke: #aa7b18;
+            stroke-width: 2;
+            fill-opacity: 0.4;
+        }
+
+        .square {
+            fill: #8be58c;
+            stroke: #2a8b45;
+            stroke-width: 2;
+            fill-opacity: 0.4;
+        }
+
+        
+        .triangle {
+            fill: url(#triGrad);
+            stroke: #9e3a6b;
+            cursor: pointer;
+            transition: fill 220ms ease, transform 220ms ease;
+        }
+
+        
+        .triangle:hover {
+            fill: #6f42c1;
+            transform: translateY(-6px) scale(1.03);
+        }
+    </style>
+   
+    <svg width="800" height="500" style="outline: 2px dashed #2a2a2a;">
+
+
+        <circle class="circle" cx="60" cy="70" r="40" />
+        <rect class="rect" x="20" y="400" width="120" height="80" />
+        <rect class="square" x="675" y="30" width="80" height="80" />
+        <polygon class="triangle" points="520,130 560,50 600,130"  />
+
     </svg>
 </body>
 
